@@ -19135,8 +19135,8 @@
           "properties": null
         },
         {
-          "description": "Create update agents, threads, and messages",
-          "displayName": "Create or update agents, threads, and messages",
+          "description": "Create or update agents, threads, and messages. Create responses and chat completions through the project OpenAI endpoint, including direct model invocation without an agent.",
+          "displayName": "Create or update agents, threads, and messages; invoke models",
           "isDataAction": true,
           "name": "Microsoft.CognitiveServices/accounts/AIServices/agents/write",
           "origin": "user",
@@ -21681,20 +21681,6 @@
       ]
     },
     {
-      "displayName": "agents",
-      "name": "accounts/AIServices/agents/session",
-      "operations": [
-        {
-          "description": "Open and control an interactive exec session in a hosted agent sandbox",
-          "displayName": "Execute commands in hosted agent sessions",
-          "isDataAction": true,
-          "name": "Microsoft.CognitiveServices/accounts/AIServices/agents/session/exec/action",
-          "origin": "user",
-          "properties": null
-        }
-      ]
-    },
-    {
       "displayName": "reinforcement learning environments",
       "name": "accounts/AIServices/rl_environments",
       "operations": [
@@ -21873,6 +21859,132 @@
           "displayName": "Create a decision.",
           "isDataAction": true,
           "name": "Microsoft.CognitiveServices/accounts/OpenAI/decisions/write",
+          "origin": "user",
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "agents",
+      "name": "accounts/AIServices/agents/endpoints/sessions/computes",
+      "operations": [
+        {
+          "description": "Read hosted agent session computes, lifecycle and egress policies, and streamed logs",
+          "displayName": "Read hosted agent session computes",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/read",
+          "origin": "user",
+          "properties": null
+        },
+        {
+          "description": "Update hosted agent session compute lifecycle policies",
+          "displayName": "Update hosted agent session computes",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/write",
+          "origin": "user",
+          "properties": null
+        },
+        {
+          "description": "Execute commands in hosted agent session computes through one-shot or interactive exec",
+          "displayName": "Execute commands in hosted agent sessions",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/exec/action",
+          "origin": "user",
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "agents",
+      "name": "accounts/AIServices/agents/endpoints/sessions/computes/ports",
+      "operations": [
+        {
+          "description": "List and read exposed hosted agent session compute ports",
+          "displayName": "Read hosted agent compute ports",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/ports/read",
+          "origin": "user",
+          "properties": null
+        },
+        {
+          "description": "Expose and unexpose hosted agent session compute ports",
+          "displayName": "Manage hosted agent compute ports",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/ports/write",
+          "origin": "user",
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "agents",
+      "name": "accounts/AIServices/agents/endpoints/sessions/computes/snapshots",
+      "operations": [
+        {
+          "description": "List and read snapshots of hosted agent session computes",
+          "displayName": "Read hosted agent compute snapshots",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/snapshots/read",
+          "origin": "user",
+          "properties": null
+        },
+        {
+          "description": "Create and delete snapshots of hosted agent session computes",
+          "displayName": "Manage hosted agent compute snapshots",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/snapshots/write",
+          "origin": "user",
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "agent_sessions",
+      "name": "accounts/AIServices/agent_sessions",
+      "operations": [
+        {
+          "description": "Get or list agent sessions, stream session events, and read session turns and items",
+          "displayName": "Read agent sessions",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/read",
+          "origin": "user",
+          "properties": null
+        },
+        {
+          "description": "Create and update agent sessions, send messages and cancel turns",
+          "displayName": "Create or update agent sessions",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/write",
+          "origin": "user",
+          "properties": null
+        },
+        {
+          "description": "Delete agent sessions",
+          "displayName": "Delete agent sessions",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/delete",
+          "origin": "user",
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "agent_sessions",
+      "name": "accounts/AIServices/agent_sessions/admin",
+      "operations": [
+        {
+          "description": "Read agent sessions created by any caller in the project, in addition to agent_sessions/read",
+          "displayName": "Read any caller's agent sessions",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/admin/read",
+          "origin": "user",
+          "properties": null
+        },
+        {
+          "description": "Update, cancel and delete agent sessions created by any caller in the project, in addition to agent_sessions/write or agent_sessions/delete",
+          "displayName": "Manage any caller's agent sessions",
+          "isDataAction": true,
+          "name": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/admin/write",
           "origin": "user",
           "properties": null
         }
