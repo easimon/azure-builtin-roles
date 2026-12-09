@@ -54,14 +54,6 @@
           "name": "Microsoft.InfinityDB/regions/read",
           "origin": null,
           "properties": null
-        },
-        {
-          "description": "List AvailableRegion resources by subscription",
-          "displayName": "AvailableRegions_ListBySubscription",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/regions/read",
-          "origin": null,
-          "properties": null
         }
       ]
     },
@@ -106,6 +98,14 @@
       "name": "accounts",
       "operations": [
         {
+          "description": "Get a Account",
+          "displayName": "Accounts_Get",
+          "isDataAction": false,
+          "name": "Microsoft.InfinityDB/accounts/read",
+          "origin": null,
+          "properties": null
+        },
+        {
           "description": "Update a Account",
           "displayName": "Accounts_Update",
           "isDataAction": false,
@@ -120,38 +120,6 @@
           "name": "Microsoft.InfinityDB/accounts/delete",
           "origin": null,
           "properties": null
-        },
-        {
-          "description": "Create a Account",
-          "displayName": "Accounts_CreateOrUpdate",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a Account",
-          "displayName": "Accounts_Get",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List Account resources by resource group",
-          "displayName": "Accounts_ListByResourceGroup",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List Account resources by subscription ID",
-          "displayName": "Accounts_ListBySubscription",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/read",
-          "origin": null,
-          "properties": null
         }
       ]
     },
@@ -159,6 +127,14 @@
       "displayName": "accounts/databases",
       "name": "accounts/databases",
       "operations": [
+        {
+          "description": "Get a Database",
+          "displayName": "Databases_Get",
+          "isDataAction": false,
+          "name": "Microsoft.InfinityDB/accounts/databases/read",
+          "origin": null,
+          "properties": null
+        },
         {
           "description": "Update a Database",
           "displayName": "Databases_Update",
@@ -172,30 +148,6 @@
           "displayName": "Databases_Delete",
           "isDataAction": false,
           "name": "Microsoft.InfinityDB/accounts/databases/delete",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Create a Database",
-          "displayName": "Databases_CreateOrUpdate",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/databases/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a Database",
-          "displayName": "Databases_Get",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/databases/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List Database resources by Account",
-          "displayName": "Databases_ListByAccount",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/databases/read",
           "origin": null,
           "properties": null
         },
@@ -214,6 +166,22 @@
           "name": "Microsoft.InfinityDB/accounts/databases/updatePrimaryRegion/action",
           "origin": null,
           "properties": null
+        },
+        {
+          "description": "Query user data and inspect query-result metadata within the authorized database scope. Table and index definitions require the table read permission.",
+          "displayName": "Read database data",
+          "isDataAction": true,
+          "name": "Microsoft.InfinityDB/accounts/databases/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Create, update, and delete user data within the authorized database scope. Does not grant schema, database lifecycle, credential, or access administration.",
+          "displayName": "Write database data",
+          "isDataAction": true,
+          "name": "Microsoft.InfinityDB/accounts/databases/write",
+          "origin": null,
+          "properties": null
         }
       ]
     },
@@ -222,10 +190,10 @@
       "name": "accounts/integrationTypes",
       "operations": [
         {
-          "description": "Delete a IntegrationType",
-          "displayName": "IntegrationTypes_Delete",
+          "description": "Get a IntegrationType",
+          "displayName": "IntegrationTypes_Get",
           "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/integrationTypes/delete",
+          "name": "Microsoft.InfinityDB/accounts/integrationTypes/read",
           "origin": null,
           "properties": null
         },
@@ -238,18 +206,10 @@
           "properties": null
         },
         {
-          "description": "Get a IntegrationType",
-          "displayName": "IntegrationTypes_Get",
+          "description": "Delete a IntegrationType",
+          "displayName": "IntegrationTypes_Delete",
           "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/integrationTypes/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List IntegrationType resources by Account",
-          "displayName": "IntegrationTypes_ListByAccount",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/integrationTypes/read",
+          "name": "Microsoft.InfinityDB/accounts/integrationTypes/delete",
           "origin": null,
           "properties": null
         }
@@ -259,6 +219,14 @@
       "displayName": "accounts/presets",
       "name": "accounts/presets",
       "operations": [
+        {
+          "description": "Get a Preset",
+          "displayName": "Presets_Get",
+          "isDataAction": false,
+          "name": "Microsoft.InfinityDB/accounts/presets/read",
+          "origin": null,
+          "properties": null
+        },
         {
           "description": "Update a Preset",
           "displayName": "Presets_Update",
@@ -272,30 +240,6 @@
           "displayName": "Presets_Delete",
           "isDataAction": false,
           "name": "Microsoft.InfinityDB/accounts/presets/delete",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Create a Preset",
-          "displayName": "Presets_CreateOrUpdate",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/presets/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a Preset",
-          "displayName": "Presets_Get",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/presets/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List Preset resources by Account",
-          "displayName": "Presets_ListByAccount",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/presets/read",
           "origin": null,
           "properties": null
         },
@@ -314,10 +258,10 @@
       "name": "accounts/presetTypes",
       "operations": [
         {
-          "description": "Delete a PresetType",
-          "displayName": "PresetTypes_Delete",
+          "description": "Get a PresetType",
+          "displayName": "PresetTypes_Get",
           "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/presetTypes/delete",
+          "name": "Microsoft.InfinityDB/accounts/presetTypes/read",
           "origin": null,
           "properties": null
         },
@@ -330,18 +274,10 @@
           "properties": null
         },
         {
-          "description": "Get a PresetType",
-          "displayName": "PresetTypes_Get",
+          "description": "Delete a PresetType",
+          "displayName": "PresetTypes_Delete",
           "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/presetTypes/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List PresetType resources by Account",
-          "displayName": "PresetTypes_ListByAccount",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/presetTypes/read",
+          "name": "Microsoft.InfinityDB/accounts/presetTypes/delete",
           "origin": null,
           "properties": null
         }
@@ -351,6 +287,14 @@
       "displayName": "accounts/integrations",
       "name": "accounts/integrations",
       "operations": [
+        {
+          "description": "Get a Integration",
+          "displayName": "Integrations_Get",
+          "isDataAction": false,
+          "name": "Microsoft.InfinityDB/accounts/integrations/read",
+          "origin": null,
+          "properties": null
+        },
         {
           "description": "Update a Integration",
           "displayName": "Integrations_Update",
@@ -368,30 +312,6 @@
           "properties": null
         },
         {
-          "description": "Create a Integration",
-          "displayName": "Integrations_CreateOrUpdate",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/integrations/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a Integration",
-          "displayName": "Integrations_Get",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/integrations/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List Integration resources by Account",
-          "displayName": "Integrations_ListByAccount",
-          "isDataAction": false,
-          "name": "Microsoft.InfinityDB/accounts/integrations/read",
-          "origin": null,
-          "properties": null
-        },
-        {
           "description": "Gets information about the stream the integration connects to.",
           "displayName": "Integrations_DescribeStream",
           "isDataAction": false,
@@ -404,6 +324,36 @@
           "displayName": "Integrations_ListFiles",
           "isDataAction": false,
           "name": "Microsoft.InfinityDB/accounts/integrations/listFiles/action",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "accounts/databases/tables",
+      "name": "accounts/databases/tables",
+      "operations": [
+        {
+          "description": "Inspect non-sensitive user table and index definitions within the authorized database scope. Does not grant user data queries or mutations, schema changes, credentials, or access administration.",
+          "displayName": "Read table and index definitions",
+          "isDataAction": true,
+          "name": "Microsoft.InfinityDB/accounts/databases/tables/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Create or alter user tables and indexes within the authorized database scope. Drops require the table delete permission. Does not grant row queries or mutations, database lifecycle, credential, or access administration.",
+          "displayName": "Create or alter tables and indexes",
+          "isDataAction": true,
+          "name": "Microsoft.InfinityDB/accounts/databases/tables/write",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Drop user tables and indexes within the authorized database scope. Does not grant database lifecycle, credential, or access administration.",
+          "displayName": "Drop tables and indexes",
+          "isDataAction": true,
+          "name": "Microsoft.InfinityDB/accounts/databases/tables/delete",
           "origin": null,
           "properties": null
         }
