@@ -4,6 +4,14 @@
   "name": "Microsoft.ManagedNetworkFabric",
   "operations": [
     {
+      "description": "Executes an Edge Approvals dry run at subscription scope.",
+      "displayName": "EdgeApprovalsDryRun_Execute",
+      "isDataAction": false,
+      "name": "Microsoft.ManagedNetworkFabric/edgeApprovalsDryRun/action",
+      "origin": null,
+      "properties": null
+    },
+    {
       "description": "Register the subscription for Microsoft.ManagedNetworkFabric",
       "displayName": "Register the Microsoft.ManagedNetworkFabric",
       "isDataAction": false,
@@ -3322,7 +3330,7 @@
           "properties": null
         },
         {
-          "description": "Move this fabric's management plane from the Azure-hosted operator to the operator on its associated on-prem cluster, using the custom location specified in the request body. Requires the Fabric to already carry its cluster association (`clusterResourceId`) and to be cloud-hosted (`managementPlaneLocation` absent or `Cloud`). Long-running: the operation records the intent, and completes once the cloud operator has released the Fabric (its host-access ownership is torn down and no further cloud-side mutation will occur), not when the on-prem operator has taken it over -- poll `managementPlaneLocation` for `OnPrem` and `managementPlaneTransition` for the hand-off's progress and any hold. While the hand-off is in flight, PUT, PATCH, DELETE, and mutating actions are refused with `FabricTransitioning`. Idempotent: invoking it on a Fabric whose hand-off is already in flight returns the in-flight operation's outcome. Consumes the Fabric resource Azure Resource Manager single-flight slot; concurrent invocations on the same Fabric return 409 until terminal `provisioningState`.",
+          "description": "Move this fabric's management plane from the Azure-hosted operator to the operator on its associated on-prem cluster. The request body names the Network Cloud cluster (`clusterResourceId`) and the custom location (`customLocationId`) that host the on-prem plane; `customLocationId` must match the Fabric's existing custom-location association. Requires the Fabric to already carry its on-prem association (`clusterResourceId` + `customLocationId`) and to be cloud-hosted (`managementPlaneLocation` absent or `Cloud`). Long-running: the operation records the intent, and completes once the cloud operator has released the Fabric (its host-access ownership is torn down and no further cloud-side mutation will occur), not when the on-prem operator has taken it over -- poll `managementPlaneLocation` for `OnPrem` and `managementPlaneTransition` for the hand-off's progress and any hold. While the hand-off is in flight, PUT, PATCH, DELETE, and mutating actions are refused with `FabricTransitioning`. Idempotent: invoking it on a Fabric whose hand-off is already in flight returns the in-flight operation's outcome. Consumes the Fabric resource Azure Resource Manager single-flight slot; concurrent invocations on the same Fabric return 409 until terminal `provisioningState`.",
           "displayName": "Fabrics_Migrate",
           "isDataAction": false,
           "name": "Microsoft.ManagedNetworkFabric/fabrics/migrate/action",
@@ -3972,7 +3980,7 @@
           "properties": null
         },
         {
-          "description": "Create a RackResource",
+          "description": "Create or update a Rack. To retry device bring-up after the previous Rack operation reaches terminal failure, correct the cause and send another PUT to the same Rack with its unchanged desired writable inputs. Do not copy read-only fields from a GET response. The retry reopens only failed device attempts; it does not reboot, reinstall, or reconfigure healthy peers. Dependency and cutover safety checks still apply. Poll the returned operation monitor when present, then read the Rack and its devices for diagnostics. The example uses the same request for an initial create and a successful update.",
           "displayName": "Racks_CreateOrUpdate",
           "isDataAction": false,
           "name": "Microsoft.ManagedNetworkFabric/fabrics/racks/write",
@@ -4092,6 +4100,20 @@
           "displayName": "Uplinks_Update",
           "isDataAction": false,
           "name": "Microsoft.ManagedNetworkFabric/fabrics/uplinks/write",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "locations/edgeApprovalsDryRun",
+      "name": "locations",
+      "operations": [
+        {
+          "description": "Executes an Edge Approvals dry run at a specified location.",
+          "displayName": "Locations_EdgeApprovalsDryRun",
+          "isDataAction": false,
+          "name": "Microsoft.ManagedNetworkFabric/locations/edgeApprovalsDryRun/action",
           "origin": null,
           "properties": null
         }
