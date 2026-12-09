@@ -1494,18 +1494,10 @@
       "name": "deletedWorkflowFactories",
       "operations": [
         {
-          "description": "Gets the properties of a soft-deleted workflow factory or lists all soft-deleted workflow factories in the specified subscription.",
-          "displayName": "Get Deleted Workflow Factory or List Deleted Workflow Factories",
+          "description": "Lists all soft-deleted workflow factories in the specified subscription.",
+          "displayName": "List Deleted Workflow Factories",
           "isDataAction": false,
           "name": "Microsoft.ContainerRegistry/deletedWorkflowFactories/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Permanently purges a soft-deleted workflow factory and all its child resources.",
-          "displayName": "Purge Deleted Workflow Factory",
-          "isDataAction": false,
-          "name": "Microsoft.ContainerRegistry/deletedWorkflowFactories/purge/action",
           "origin": null,
           "properties": null
         }
@@ -1802,6 +1794,28 @@
           "displayName": "Get Trigger History or List Trigger Histories",
           "isDataAction": false,
           "name": "Microsoft.ContainerRegistry/workflowFactories/triggers/histories/read",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "Deleted Workflow Factories",
+      "name": "locations/deletedWorkflowFactories",
+      "operations": [
+        {
+          "description": "Gets the properties of a soft-deleted workflow factory in the specified location.",
+          "displayName": "Get Deleted Workflow Factory by Location",
+          "isDataAction": false,
+          "name": "Microsoft.ContainerRegistry/locations/deletedWorkflowFactories/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Permanently purges a soft-deleted workflow factory in the specified location and all its child resources.",
+          "displayName": "Purge Deleted Workflow Factory by Location",
+          "isDataAction": false,
+          "name": "Microsoft.ContainerRegistry/locations/deletedWorkflowFactories/purge/action",
           "origin": null,
           "properties": null
         }
