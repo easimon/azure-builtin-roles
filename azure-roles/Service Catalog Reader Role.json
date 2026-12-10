@@ -1,0 +1,39 @@
+{
+  "assignableScopes": [
+    "/"
+  ],
+  "createdBy": null,
+  "description": "Service Catalog Reader Role to read Microsoft.Mission service catalogs and catalog services. Does not grant access to Template Specs or other resources in the catalog managed resource group; use native Azure roles (for example, Template Spec Reader).",
+  "id": "/providers/Microsoft.Authorization/roleDefinitions/f50b7c3a-e374-4ba0-8a4b-5fb13a86bd35",
+  "name": "f50b7c3a-e374-4ba0-8a4b-5fb13a86bd35",
+  "permissions": [
+    {
+      "actions": [
+        "Microsoft.Mission/Locations/OperationStatuses/read",
+        "Microsoft.Mission/Operations/read",
+        "Microsoft.Mission/serviceCatalogs/read",
+        "Microsoft.Mission/catalogServices/read",
+        "Microsoft.Authorization/*/read",
+        "Microsoft.Insights/alertRules/read",
+        "Microsoft.Resources/deployments/read",
+        "Microsoft.Resources/subscriptions/read",
+        "Microsoft.Resources/subscriptions/resourceGroups/read",
+        "Microsoft.Resources/subscriptions/resourcegroups/deployments/read",
+        "Microsoft.Resources/subscriptions/operationresults/read",
+        "Microsoft.ResourceHealth/availabilityStatuses/read",
+        "Microsoft.Features/providers/features/read",
+        "Microsoft.Features/features/read"
+      ],
+      "condition": null,
+      "conditionVersion": null,
+      "dataActions": [],
+      "notActions": [],
+      "notDataActions": []
+    }
+  ],
+  "roleName": "Service Catalog Reader Role",
+  "roleType": "BuiltInRole",
+  "systemData": null,
+  "type": "Microsoft.Authorization/roleDefinitions",
+  "updatedBy": null
+}
