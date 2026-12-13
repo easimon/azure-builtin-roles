@@ -343,7 +343,7 @@
       "name": "clusters/administrators",
       "operations": [
         {
-          "description": "Creates or updates an EntraID administrator for the specified HorizonDb cluster.",
+          "description": "Creates or updates a Microsoft Entra administrator for the specified HorizonDb cluster. An explicit tenantId must match the cluster's configured Microsoft Entra tenant; cross-tenant administrators are not supported. If tenantId is omitted, the configured cluster tenant is used. Requests are rejected when the enabled cluster has no non-empty tenant configured.",
           "displayName": "Create or Update HorizonDb administrator",
           "isDataAction": false,
           "name": "Microsoft.HorizonDb/clusters/administrators/write",
@@ -387,7 +387,7 @@
       "name": "clusters/microsoftEntraAdministrators",
       "operations": [
         {
-          "description": "Creates or updates an EntraID administrator for the specified HorizonDb cluster.",
+          "description": "Creates or updates a Microsoft Entra administrator for the specified HorizonDb cluster. An explicit tenantId must match the cluster's configured Microsoft Entra tenant; cross-tenant administrators are not supported. If tenantId is omitted, the configured cluster tenant is used. Requests are rejected when the enabled cluster has no non-empty tenant configured.",
           "displayName": "Create or Update HorizonDb administrator",
           "isDataAction": false,
           "name": "Microsoft.HorizonDb/clusters/microsoftEntraAdministrators/write",
