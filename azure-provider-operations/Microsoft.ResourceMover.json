@@ -494,7 +494,7 @@
       "name": "moveProjects/moveBatches",
       "operations": [
         {
-          "description": "Patches a move batch. `moveApplications` is immutable after create and cannot be patched.\nStatus transitions support finalizing from `Ready`/`Warning` and reopening from `Finalized`.\nReopening preserves the plan and findings and does not release application reservations.",
+          "description": "Patches a move batch. `moveApplications` is immutable after create and cannot be patched.\nStatus transitions support locking from `Ready`/`Warning` and reopening from `Locked`.\nReopening preserves the plan and findings and does not release application reservations.",
           "displayName": "MoveBatches_Update",
           "isDataAction": false,
           "name": "Microsoft.ResourceMover/moveProjects/moveBatches/write",
@@ -510,7 +510,7 @@
           "properties": null
         },
         {
-          "description": "Creates or updates a move batch. `moveBatchStatus` is service-owned on PUT:\na supplied status differing from the stored status returns 400 `InvalidField`.\nOmission or an identical status preserves replacement behavior; replacing a\n`Finalized` batch returns 409 `InvalidBatchState`. Use PATCH for status changes.",
+          "description": "Creates or updates a move batch. `moveBatchStatus` is service-owned on PUT:\na supplied status differing from the stored status returns 400 `InvalidField`.\nOmission or an identical status preserves replacement behavior; replacing a\n`Locked` batch returns 409 `InvalidBatchState`. Use PATCH for status changes.",
           "displayName": "MoveBatches_CreateOrUpdate",
           "isDataAction": false,
           "name": "Microsoft.ResourceMover/moveProjects/moveBatches/write",
@@ -628,7 +628,7 @@
       "name": "moveProjects/moveBatches/moveActions",
       "operations": [
         {
-          "description": "Patches a move action. `kind`, `sourceResourceId`, and `moveType` are immutable after create.\nplacement applies to Manual/Script; excluded applies to MoveResource (AutoMove/ManualMove)\nand must be the sole PATCH property.",
+          "description": "Patches a move action. `kind` is immutable after create. For MoveResource actions,\n`excluded`, `existingTargetResourceId`, `dependsOn` (overrides), and `targetSettings` are patchable;\n`excluded` must be the sole PATCH property. For Script actions, `runbookId` and `placement` are\npatchable; for Manual actions, `manualActionDescription`, `timeout`, and `placement` are patchable.",
           "displayName": "MoveActions_Update",
           "isDataAction": false,
           "name": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/write",
