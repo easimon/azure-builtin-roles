@@ -4,16 +4,16 @@
   "name": "Microsoft.DigitalAssets",
   "operations": [
     {
-      "description": "Register the subscription for Microsoft.DigitalAssets",
-      "displayName": "Register the Microsoft.DigitalAssets",
+      "description": "Registers the subscription for the Microsoft.DigitalAssets resource provider.",
+      "displayName": "Register the Microsoft.DigitalAssets resource provider",
       "isDataAction": false,
       "name": "Microsoft.DigitalAssets/register/action",
       "origin": null,
       "properties": null
     },
     {
-      "description": "Unregister the subscription for Microsoft.DigitalAssets",
-      "displayName": "Unregister the Microsoft.DigitalAssets",
+      "description": "Unregisters the subscription from the Microsoft.DigitalAssets resource provider.",
+      "displayName": "Unregister the Microsoft.DigitalAssets resource provider",
       "isDataAction": false,
       "name": "Microsoft.DigitalAssets/unregister/action",
       "origin": null,
@@ -22,136 +22,138 @@
   ],
   "resourceTypes": [
     {
-      "displayName": "Locations/OperationStatuses",
+      "displayName": "Operation statuses",
       "name": "Locations/OperationStatuses",
       "operations": [
         {
-          "description": "write OperationStatuses",
-          "displayName": "write_OperationStatuses",
-          "isDataAction": false,
-          "name": "Microsoft.DigitalAssets/Locations/OperationStatuses/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "read OperationStatuses",
-          "displayName": "read_OperationStatuses",
+          "description": "Reads the status of an asynchronous operation.",
+          "displayName": "Read operation status",
           "isDataAction": false,
           "name": "Microsoft.DigitalAssets/Locations/OperationStatuses/read",
           "origin": null,
           "properties": null
+        },
+        {
+          "description": "Writes the status of an asynchronous operation.",
+          "displayName": "Write operation status",
+          "isDataAction": false,
+          "name": "Microsoft.DigitalAssets/Locations/OperationStatuses/write",
+          "origin": null,
+          "properties": null
         }
       ]
     },
     {
-      "displayName": "zkpRollups",
+      "displayName": "ZKP rollups",
       "name": "zkpRollups",
       "operations": [
         {
-          "description": "Updates rollup tags, identity attachments or configuration. Metadata-only updates complete synchronously. Configuration changes reconcile the rollup and existing partition asynchronously, preserving checkpoints and discovered contracts.",
-          "displayName": "ZkpRollups_Update",
+          "description": "Gets or lists ZKP rollups.",
+          "displayName": "Read ZKP rollups",
+          "isDataAction": false,
+          "name": "Microsoft.DigitalAssets/zkpRollups/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Creates, replaces or updates a ZKP rollup.",
+          "displayName": "Create or update ZKP rollups",
           "isDataAction": false,
           "name": "Microsoft.DigitalAssets/zkpRollups/write",
           "origin": null,
           "properties": null
         },
         {
-          "description": "Delete a ZkpRollup",
-          "displayName": "ZkpRollups_Delete",
+          "description": "Deletes a ZKP rollup.",
+          "displayName": "Delete ZKP rollups",
           "isDataAction": false,
           "name": "Microsoft.DigitalAssets/zkpRollups/delete",
           "origin": null,
           "properties": null
-        },
-        {
-          "description": "Creates or replaces a ZKP rollup.",
-          "displayName": "ZkpRollups_CreateOrUpdate",
-          "isDataAction": false,
-          "name": "Microsoft.DigitalAssets/zkpRollups/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a ZkpRollup",
-          "displayName": "ZkpRollups_Get",
-          "isDataAction": false,
-          "name": "Microsoft.DigitalAssets/zkpRollups/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List ZkpRollup resources by resource group",
-          "displayName": "ZkpRollups_ListByResourceGroup",
-          "isDataAction": false,
-          "name": "Microsoft.DigitalAssets/zkpRollups/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List ZkpRollup resources by subscription ID",
-          "displayName": "ZkpRollups_ListBySubscription",
-          "isDataAction": false,
-          "name": "Microsoft.DigitalAssets/zkpRollups/read",
-          "origin": null,
-          "properties": null
         }
       ]
     },
     {
-      "displayName": "zkpRollups/partitions",
+      "displayName": "Partitions",
       "name": "zkpRollups/partitions",
       "operations": [
         {
-          "description": "Update a Partition",
-          "displayName": "Partitions_Update",
+          "description": "Gets or lists the partitions of a ZKP rollup.",
+          "displayName": "Read partitions",
+          "isDataAction": false,
+          "name": "Microsoft.DigitalAssets/zkpRollups/partitions/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Creates, replaces or updates a partition of a ZKP rollup.",
+          "displayName": "Create or update partitions",
           "isDataAction": false,
           "name": "Microsoft.DigitalAssets/zkpRollups/partitions/write",
           "origin": null,
           "properties": null
         },
         {
-          "description": "Delete a Partition",
-          "displayName": "Partitions_Delete",
+          "description": "Deletes a partition of a ZKP rollup.",
+          "displayName": "Delete partitions",
           "isDataAction": false,
           "name": "Microsoft.DigitalAssets/zkpRollups/partitions/delete",
           "origin": null,
           "properties": null
-        },
+        }
+      ]
+    },
+    {
+      "displayName": "Operations",
+      "name": "operations",
+      "operations": [
         {
-          "description": "Creates or replaces a partition.",
-          "displayName": "Partitions_CreateOrUpdate",
+          "description": "Lists the operations of the Microsoft.DigitalAssets resource provider.",
+          "displayName": "List operations",
           "isDataAction": false,
-          "name": "Microsoft.DigitalAssets/zkpRollups/partitions/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a Partition",
-          "displayName": "Partitions_Get",
-          "isDataAction": false,
-          "name": "Microsoft.DigitalAssets/zkpRollups/partitions/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List Partition resources by ZkpRollup",
-          "displayName": "Partitions_ListByParent",
-          "isDataAction": false,
-          "name": "Microsoft.DigitalAssets/zkpRollups/partitions/read",
+          "name": "Microsoft.DigitalAssets/operations/read",
           "origin": null,
           "properties": null
         }
       ]
     },
     {
-      "displayName": "operations",
-      "name": "operations",
+      "displayName": "Provider permissions",
+      "name": "providerPermissions",
       "operations": [
         {
-          "description": "read operations",
-          "displayName": "read_operations",
+          "description": "Reads the permissions of the Microsoft.DigitalAssets resource provider.",
+          "displayName": "Read provider permissions",
           "isDataAction": false,
-          "name": "Microsoft.DigitalAssets/operations/read",
+          "name": "Microsoft.DigitalAssets/providerPermissions/read",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "Resource types",
+      "name": "resourceTypes",
+      "operations": [
+        {
+          "description": "Reads the resource types of the Microsoft.DigitalAssets resource provider.",
+          "displayName": "Read resource types",
+          "isDataAction": false,
+          "name": "Microsoft.DigitalAssets/resourceTypes/read",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "SKUs",
+      "name": "skus",
+      "operations": [
+        {
+          "description": "Reads the SKUs of the Microsoft.DigitalAssets resource provider.",
+          "displayName": "Read SKUs",
+          "isDataAction": false,
+          "name": "Microsoft.DigitalAssets/skus/read",
           "origin": null,
           "properties": null
         }
