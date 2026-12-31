@@ -26,24 +26,24 @@
       "name": "goalAssignments",
       "operations": [
         {
-          "description": "Action to exclude a resource from goal assignment.",
-          "displayName": "GoalAssignments_UpdateGoalResources",
+          "description": "Lists goal assignments in a service group.",
+          "displayName": "GoalAssignments_List",
           "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/goalAssignments/updateGoalResources/action",
+          "name": "Microsoft.AzureResilienceManagement/goalAssignments/read",
           "origin": null,
           "properties": null
         },
         {
-          "description": "Refreshes the goal resources under a goal assignment. This operation scans for new resources under the scope of the assignment.",
-          "displayName": "GoalAssignments_RefreshGoalResources",
+          "description": "Gets a goal assignment.",
+          "displayName": "GoalAssignments_Get",
           "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/goalAssignments/refreshGoalResources/action",
+          "name": "Microsoft.AzureResilienceManagement/goalAssignments/read",
           "origin": null,
           "properties": null
         },
         {
-          "description": "Updates a goal assignment.",
-          "displayName": "GoalAssignments_Update",
+          "description": "Creates or updates a goal assignment.",
+          "displayName": "GoalAssignments_CreateOrUpdate",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/goalAssignments/write",
           "origin": null,
@@ -58,58 +58,10 @@
           "properties": null
         },
         {
-          "description": "Creates or updates a goal assignment.",
-          "displayName": "GoalAssignments_CreateOrUpdate",
+          "description": "Updates a goal assignment.",
+          "displayName": "GoalAssignments_Update",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/goalAssignments/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Gets a goal assignment.",
-          "displayName": "GoalAssignments_Get",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/goalAssignments/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Lists goal assignments in a service group.",
-          "displayName": "GoalAssignments_List",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/goalAssignments/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Recommends capacity improvements for resources under the goal assignments scope. Returns AI-powered capacity assessments and recommendations.",
-          "displayName": "GoalAssignments_RecommendCapacity",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/goalAssignments/recommendCapacity/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Recommends capacity improvements for resources under the goal assignments scope. Returns AI-powered capacity assessments and recommendations. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "GoalAssignments_RecommendCapacity",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/goalAssignments/recommendCapacity/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Refreshes the goal resources under a goal assignment. This operation scans for new resources under the scope of the assignment. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "GoalAssignments_RefreshGoalResources",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/goalAssignments/refreshGoalResources/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Action to exclude a resource from goal assignment. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "GoalAssignments_UpdateGoalResources",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/goalAssignments/updateGoalResources/action",
           "origin": null,
           "properties": null
         },
@@ -118,6 +70,14 @@
           "displayName": "GoalAssignments_RecommendCapacity",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/goalAssignments/recommendCapacity/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Refreshes the goal resources under a goal assignment. This operation scans for new resources under the scope of the assignment.",
+          "displayName": "GoalAssignments_RefreshGoalResources",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/goalAssignments/refreshGoalResources/action",
           "origin": null,
           "properties": null
         },
@@ -172,6 +132,46 @@
       "name": "drills",
       "operations": [
         {
+          "description": "List Drill resources by tenant",
+          "displayName": "Drills_List",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/drills/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Get a Drill",
+          "displayName": "Drills_Get",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/drills/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Create a Drill",
+          "displayName": "Drills_Create",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/drills/write",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Delete a Drill",
+          "displayName": "Drills_Delete",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/drills/delete",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Update a Drill",
+          "displayName": "Drills_Update",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/drills/write",
+          "origin": null,
+          "properties": null
+        },
+        {
           "description": "This enables the user to include, exclude or update resources from their Drill.",
           "displayName": "Drills_AddOrUpdateResources",
           "isDataAction": false,
@@ -188,10 +188,10 @@
           "properties": null
         },
         {
-          "description": "This triggers detection of any drifts from the desired state of Target and capabilities and RBAC.",
-          "displayName": "Drills_RefreshReadinessState",
+          "description": "This triggers detection of any drifts from the desired state of Resources and RBAC.",
+          "displayName": "Drills_ResyncReadinessCheck",
           "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/refreshReadinessState/action",
+          "name": "Microsoft.AzureResilienceManagement/drills/resyncReadinessCheck/action",
           "origin": null,
           "properties": null
         },
@@ -204,111 +204,7 @@
           "properties": null
         },
         {
-          "description": "Update a Drill",
-          "displayName": "Drills_Update",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Delete a Drill",
-          "displayName": "Drills_Delete",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/delete",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Create a Drill",
-          "displayName": "Drills_Create",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a Drill",
-          "displayName": "Drills_Get",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List Drill resources by tenant",
-          "displayName": "Drills_List",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This triggers detection of any drifts from the desired state of Target and capabilities and RBAC.",
-          "displayName": "Drills_ResyncReadinessCheck",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/resyncReadinessCheck/action",
-          "origin": null,
-          "properties": null
-        },
-        {
           "description": "This returns eligible resource to be faulted or failed over.",
-          "displayName": "Drills_ValidateForExecution",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/validateForExecution/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This triggers detection of any drifts from the desired state of Resources and RBAC.",
-          "displayName": "Drills_RefreshReadinessState",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/refreshReadinessState/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This triggers detection of any drifts from the desired state of Resources and RBAC.",
-          "displayName": "Drills_ResyncReadinessCheck",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/resyncReadinessCheck/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This enables the user to include, exclude or update resources from their Drill. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "Drills_AddOrUpdateResources",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/addOrUpdateResources/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This ends the currently running instance of the Drill. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "Drills_End",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/end/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This triggers detection of any drifts from the desired state of Resources and RBAC. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "Drills_ResyncReadinessCheck",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/resyncReadinessCheck/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This starts a new running instance of the Drill. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "Drills_Start",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/start/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This returns eligible resource to be faulted or failed over. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
           "displayName": "Drills_ValidateForExecution",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/drills/validateForExecution/action",
@@ -344,6 +240,46 @@
       "name": "recoveryPlans",
       "operations": [
         {
+          "description": "List RecoveryPlan resources by tenant",
+          "displayName": "RecoveryPlans_List",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Get a RecoveryPlan",
+          "displayName": "RecoveryPlans_Get",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Create a RecoveryPlan",
+          "displayName": "RecoveryPlans_CreateOrUpdate",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/write",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Delete a RecoveryPlan",
+          "displayName": "RecoveryPlans_Delete",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/delete",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Update a RecoveryPlan",
+          "displayName": "RecoveryPlans_Update",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/write",
+          "origin": null,
+          "properties": null
+        },
+        {
           "description": "This action performs the necessary readiness check on the recovery orchestration plan to ensure it is in the desired state and eligible for all recovery actions, including all protected resources.",
           "displayName": "RecoveryPlanActions_CheckReadiness",
           "isDataAction": false,
@@ -368,6 +304,14 @@
           "properties": null
         },
         {
+          "description": "Fetches the recovery point selected for each selected recovery resource using the effective recovery point policy. Request policy overrides apply only to this request and do not modify saved profiles. The final result of the long-running operation contains the selected recovery points.",
+          "displayName": "RecoveryPlanActions_FetchRecoveryPoints",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/fetchRecoveryPoints/action",
+          "origin": null,
+          "properties": null
+        },
+        {
           "description": "This action finalizes the recovery orchestration plan, ensuring all necessary configurations are in place.",
           "displayName": "RecoveryPlanActions_Finalize",
           "isDataAction": false,
@@ -380,6 +324,14 @@
           "displayName": "RecoveryPlanActions_Reprotect",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/recoveryPlans/reprotect/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Starts a restore job for the selected included recovery resources. Omitted request content selects all included resources using policy defaults. Recovery point selections and policy overrides apply only to this request and do not modify saved profiles.",
+          "displayName": "RecoveryPlanActions_Restore",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/restore/action",
           "origin": null,
           "properties": null
         },
@@ -440,6 +392,14 @@
           "properties": null
         },
         {
+          "description": "Starts a job to validate restore readiness for the selected included recovery resources. Returns a job acknowledgement, not qualification results. Readiness failures are reported through the job, task, and job resource error details. Omitted request content selects all included resources using policy defaults; request overrides do not modify saved profiles.",
+          "displayName": "RecoveryPlanActions_ValidateForRestore",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForRestore/action",
+          "origin": null,
+          "properties": null
+        },
+        {
           "description": "This action checks if the recovery orchestration plan is eligible for test failover operation, ensuring it meets the necessary criteria and provides a list of qualified and unqualified resources.",
           "displayName": "RecoveryPlanActions_ValidateForTestFailover",
           "isDataAction": false,
@@ -452,182 +412,6 @@
           "displayName": "RecoveryPlanActions_ValidateForTestFailoverCleanup",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForTestFailoverCleanup/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Update a RecoveryPlan",
-          "displayName": "RecoveryPlans_Update",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Delete a RecoveryPlan",
-          "displayName": "RecoveryPlans_Delete",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/delete",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Create a RecoveryPlan",
-          "displayName": "RecoveryPlans_CreateOrUpdate",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a RecoveryPlan",
-          "displayName": "RecoveryPlans_Get",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List RecoveryPlan resources by tenant",
-          "displayName": "RecoveryPlans_List",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action performs the necessary readiness check on the recovery orchestration plan to ensure it is in the desired state and eligible for all recovery actions, including all protected resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_CheckReadiness",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/checkReadiness/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action triggers the failover operation on the recovery orchestration plan for the qualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_Failover",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/failover/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action triggers the failover commit operation on the recovery orchestration plan for the qualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_FailoverCommit",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/failoverCommit/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action finalizes the recovery orchestration plan, ensuring all necessary configurations are in place. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_Finalize",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/finalize/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action triggers the reprotect operation on the recovery orchestration plan for the qualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_Reprotect",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/reprotect/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action triggers the test failover operation on the recovery orchestration plan for the qualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_TestFailover",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/testFailover/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action triggers the test failover cleanup operation on the recovery orchestration plan for the qualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_TestFailoverCleanup",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/testFailoverCleanup/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action adds or updates the resources to be included in the recovery orchestration plan. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_UpdateResources",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/updateResources/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action checks if the recovery orchestration plan is eligible for failover operation, ensuring it meets the necessary criteria and provides a list of qualified and unqualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_ValidateForFailover",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForFailover/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action checks if the recovery orchestration plan is eligible for failover commit operation, ensuring it meets the necessary criteria and provides a list of qualified and unqualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_ValidateForFailoverCommit",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForFailoverCommit/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action checks if the recovery orchestration plan is eligible for operations like failover and reprotect, ensuring it meets the necessary criteria. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_ValidateForOperation",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForOperation/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action checks if the recovery orchestration plan is eligible for reprotect operation, ensuring it meets the necessary criteria and provides a list of qualified and unqualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_ValidateForReprotect",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForReprotect/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action checks if the recovery orchestration plan is eligible for test failover operation, ensuring it meets the necessary criteria and provides a list of qualified and unqualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_ValidateForTestFailover",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForTestFailover/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action checks if the recovery orchestration plan is eligible for test failover cleanup operation, ensuring it meets the necessary criteria and provides a list of qualified and unqualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryPlanActions_ValidateForTestFailoverCleanup",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForTestFailoverCleanup/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Fetches the recovery point selected for each selected recovery resource using the effective recovery point policy. Request policy overrides apply only to this request and do not modify saved profiles. The final result of the long-running operation contains the selected recovery points.",
-          "displayName": "RecoveryPlanActions_FetchRecoveryPoints",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/fetchRecoveryPoints/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Starts a restore job for the selected included recovery resources. Omitted request content selects all included resources using policy defaults. Recovery point selections and policy overrides apply only to this request and do not modify saved profiles.",
-          "displayName": "RecoveryPlanActions_Restore",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/restore/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Starts a job to validate restore readiness for the selected included recovery resources. Returns a job acknowledgement, not qualification results. Readiness failures are reported through the job, task, and job resource error details. Omitted request content selects all included resources using policy defaults; request overrides do not modify saved profiles.",
-          "displayName": "RecoveryPlanActions_ValidateForRestore",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForRestore/action",
           "origin": null,
           "properties": null
         }
@@ -746,9 +530,25 @@
       ]
     },
     {
-      "displayName": "recoveryPlans/recoveryJobs/cancel",
+      "displayName": "recoveryPlans/recoveryJobs",
       "name": "recoveryPlans/recoveryJobs",
       "operations": [
+        {
+          "description": "List RecoveryJob resources by RecoveryPlan",
+          "displayName": "RecoveryJobs_List",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Get a RecoveryJob",
+          "displayName": "RecoveryJobs_Get",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs/read",
+          "origin": null,
+          "properties": null
+        },
         {
           "description": "This action attempts to cancel the ongoing recovery orchestration job.",
           "displayName": "RecoveryJobs_Cancel",
@@ -767,46 +567,6 @@
         },
         {
           "description": "This action retries the ongoing recovery orchestration job for resources that failed in previous attempts.",
-          "displayName": "RecoveryJobs_Retry",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs/retry/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a RecoveryJob",
-          "displayName": "RecoveryJobs_Get",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List RecoveryJob resources by RecoveryPlan",
-          "displayName": "RecoveryJobs_List",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action attempts to cancel the ongoing recovery orchestration job. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryJobs_Cancel",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs/cancel/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action resumes the ongoing recovery orchestration job that was paused for required user intervention. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "RecoveryJobs_Resume",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs/resume/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This action retries the ongoing recovery orchestration job for resources that failed in previous attempts. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
           "displayName": "RecoveryJobs_Retry",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs/retry/action",
@@ -838,9 +598,25 @@
       ]
     },
     {
-      "displayName": "drills/drillRuns/addNotes",
+      "displayName": "drills/drillRuns",
       "name": "drills/drillRuns",
       "operations": [
+        {
+          "description": "List DrillRun resources by Drill",
+          "displayName": "DrillRuns_List",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Get a DrillRun",
+          "displayName": "DrillRuns_Get",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/read",
+          "origin": null,
+          "properties": null
+        },
         {
           "description": "This enables the user to add notes on this Drill Run.",
           "displayName": "DrillRuns_AddNotes",
@@ -854,6 +630,22 @@
           "displayName": "DrillRuns_FailOver",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/failOver/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "This generates, or regenerates, the report for this Drill Run. The action is idempotent and is safe to call at any time: a call that arrives while a generation is already running joins it, and a call made after a failed attempt retries it. A report that has been finalized is never regenerated.",
+          "displayName": "DrillRuns_GenerateReport",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/generateReport/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "This returns a short-lived, read-only URL to download the report for this Drill Run. The URL expires at the returned expiryTimestamp and grants access to that single report only.",
+          "displayName": "DrillRuns_ListReportDownloadUrl",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/listReportDownloadUrl/action",
           "origin": null,
           "properties": null
         },
@@ -875,110 +667,6 @@
         },
         {
           "description": "This unblocks a Failover workflow that is paused after the Fault stage, to proceed to the Failover stage.",
-          "displayName": "DrillRuns_Resume",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/resume/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This initiates a new Test-Failover operation on this Drill Run.",
-          "displayName": "DrillRuns_TestFailOver",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/testFailOver/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This initiates a new Test-Failover Cleanup operation on this Drill Run.",
-          "displayName": "DrillRuns_TestFailOverCleanup",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/testFailOverCleanup/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a DrillRun",
-          "displayName": "DrillRuns_Get",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List DrillRun resources by Drill",
-          "displayName": "DrillRuns_List",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This generates, or regenerates, the report for this Drill Run. The action is idempotent and is safe to call at any time: a call that arrives while a generation is already running joins it, and a call made after a failed attempt retries it. A report that has been finalized is never regenerated.",
-          "displayName": "DrillRuns_GenerateReport",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/generateReport/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This returns a short-lived, read-only URL to download the report for this Drill Run. The URL expires at the returned expiryTimestamp and grants access to that single report only.",
-          "displayName": "DrillRuns_ListReportDownloadUrl",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/listReportDownloadUrl/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This enables the user to add notes on this Drill Run. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "DrillRuns_AddNotes",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/addNotes/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This initiates a new Failover operation on this Drill Run. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "DrillRuns_FailOver",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/failOver/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This generates, or regenerates, the report for this Drill Run. The action is idempotent and is safe to call at any time: a call that arrives while a generation is already running joins it, and a call made after a failed attempt retries it. A report that has been finalized is never regenerated. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "DrillRuns_GenerateReport",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/generateReport/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This returns a short-lived, read-only URL to download the report for this Drill Run. The URL expires at the returned expiryTimestamp and grants access to that single report only. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "DrillRuns_ListReportDownloadUrl",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/listReportDownloadUrl/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This enables the user to mark this stage as complete, disabling further retries on it. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "DrillRuns_MarkAsComplete",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/markAsComplete/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This initiates a new Reprotect operation on this Drill Run. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
-          "displayName": "DrillRuns_Reprotect",
-          "isDataAction": false,
-          "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/reprotect/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "This unblocks a Failover workflow that is paused after the Fault stage, to proceed to the Failover stage. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version.",
           "displayName": "DrillRuns_Resume",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/drills/drillRuns/resume/action",
@@ -1186,6 +874,20 @@
           "displayName": "RecoveryConfigProfiles_Update",
           "isDataAction": false,
           "name": "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryConfigProfiles/write",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "providerPermissions",
+      "name": "providerPermissions",
+      "operations": [
+        {
+          "description": "read providerPermissions",
+          "displayName": "read_providerPermissions",
+          "isDataAction": false,
+          "name": "Microsoft.AzureResilienceManagement/providerPermissions/read",
           "origin": null,
           "properties": null
         }
