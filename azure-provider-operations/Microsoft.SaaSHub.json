@@ -12,18 +12,10 @@
       "properties": null
     },
     {
-      "description": "Register the subscription for Microsoft.SaaSHub",
-      "displayName": "Register the Microsoft.SaaSHub",
+      "description": "Evaluates whether the request payload can create a new cloud service resource.\nOnly available starting in API version 2025-07-01-preview.",
+      "displayName": "ResourceGroupLevelProviderActions_CanCreate",
       "isDataAction": false,
-      "name": "Microsoft.SaaSHub/register/action",
-      "origin": null,
-      "properties": null
-    },
-    {
-      "description": "Unregister the subscription for Microsoft.SaaSHub",
-      "displayName": "Unregister the Microsoft.SaaSHub",
-      "isDataAction": false,
-      "name": "Microsoft.SaaSHub/unregister/action",
+      "name": "Microsoft.SaaSHub/canCreate/action",
       "origin": null,
       "properties": null
     },
@@ -32,14 +24,6 @@
       "displayName": "ProviderLevelActions_TenantLevelCanCreate",
       "isDataAction": false,
       "name": "Microsoft.SaaSHub/tenantLevelCanCreate/action",
-      "origin": null,
-      "properties": null
-    },
-    {
-      "description": "Evaluates whether the request payload can create a new cloud service resource.\nOnly available starting in API version 2025-07-01-preview.",
-      "displayName": "ResourceGroupLevelProviderActions_CanCreate",
-      "isDataAction": false,
-      "name": "Microsoft.SaaSHub/canCreate/action",
       "origin": null,
       "properties": null
     },
@@ -60,7 +44,7 @@
       "properties": null
     },
     {
-      "description": "Gets coterm end dates for multiple resources at resource group level.\nOnly available in API version 2025-07-01-preview.",
+      "description": "Gets coterm end dates for multiple resources at resource group level.\nOnly available starting in API version 2025-07-01-preview.",
       "displayName": "ResourceGroupLevelProviderActions_GetCotermEndDates",
       "isDataAction": false,
       "name": "Microsoft.SaaSHub/coterminousDates/action",
@@ -114,6 +98,22 @@
       "name": "Microsoft.SaaSHub/validateAddOnEligibility/action",
       "origin": null,
       "properties": null
+    },
+    {
+      "description": "Register the subscription for Microsoft.SaaSHub",
+      "displayName": "Register the Microsoft.SaaSHub",
+      "isDataAction": false,
+      "name": "Microsoft.SaaSHub/register/action",
+      "origin": null,
+      "properties": null
+    },
+    {
+      "description": "Unregister the subscription for Microsoft.SaaSHub",
+      "displayName": "Unregister the Microsoft.SaaSHub",
+      "isDataAction": false,
+      "name": "Microsoft.SaaSHub/unregister/action",
+      "origin": null,
+      "properties": null
     }
   ],
   "resourceTypes": [
@@ -157,46 +157,6 @@
       "displayName": "cloudServices",
       "name": "cloudServices",
       "operations": [
-        {
-          "description": "Cancels a SaaSHub cloud service.",
-          "displayName": "CloudServices_Cancel",
-          "isDataAction": false,
-          "name": "Microsoft.SaaSHub/cloudServices/cancel/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Merges multiple cloud service resources into one target cloud service resource. The resource name in URL is the target, and the list of source cloud service resource and quantity will be specified in request payload",
-          "displayName": "CloudServices_Merge",
-          "isDataAction": false,
-          "name": "Microsoft.SaaSHub/cloudServices/merge/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Evaluates whether the request payload can update an existing cloud service resource.",
-          "displayName": "CloudServices_CanUpdate",
-          "isDataAction": false,
-          "name": "Microsoft.SaaSHub/cloudServices/canUpdate/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Evaluates whether an existing cloud service resource can be cancelled.",
-          "displayName": "CloudServices_CanCancel",
-          "isDataAction": false,
-          "name": "Microsoft.SaaSHub/cloudServices/canCancel/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Evaluates whether the source cloud service resource can be merged to target cloud service resource.",
-          "displayName": "CloudServices_CanMerge",
-          "isDataAction": false,
-          "name": "Microsoft.SaaSHub/cloudServices/canMerge/action",
-          "origin": null,
-          "properties": null
-        },
         {
           "description": "Lists the SaaSHub cloud services under the subscription.",
           "displayName": "CloudServices_ListBySubscription",
@@ -266,6 +226,14 @@
           "displayName": "CloudServices_CanUpdate",
           "isDataAction": false,
           "name": "Microsoft.SaaSHub/cloudServices/canUpdate/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Cancels a SaaSHub cloud service.",
+          "displayName": "CloudServices_Cancel",
+          "isDataAction": false,
+          "name": "Microsoft.SaaSHub/cloudServices/cancel/action",
           "origin": null,
           "properties": null
         },
@@ -458,6 +426,20 @@
           "displayName": "read_tenantOperationStatuses",
           "isDataAction": false,
           "name": "Microsoft.SaaSHub/locations/tenantOperationStatuses/read",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "providerPermissions",
+      "name": "providerPermissions",
+      "operations": [
+        {
+          "description": "read providerPermissions",
+          "displayName": "read_providerPermissions",
+          "isDataAction": false,
+          "name": "Microsoft.SaaSHub/providerPermissions/read",
           "origin": null,
           "properties": null
         }
