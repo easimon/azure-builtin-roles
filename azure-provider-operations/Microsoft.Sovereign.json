@@ -30,36 +30,6 @@
   ],
   "resourceTypes": [
     {
-      "displayName": "landingZoneConfigurations/createCopy",
-      "name": "landingZoneConfigurations",
-      "operations": [
-        {
-          "description": "Provides a mechanism to create a copy of the landing zone configuration.",
-          "displayName": "LandingZonesConfigurations_CreateCopy",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneConfigurations/createCopy/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Generate the landing zone.",
-          "displayName": "LandingZonesConfigurations_GenerateLandingZone",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneConfigurations/generateLandingZone/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Provides a mechanism to update the authoring status.",
-          "displayName": "LandingZonesConfigurations_UpdateAuthoringStatus",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneConfigurations/updateAuthoringStatus/action",
-          "origin": null,
-          "properties": null
-        }
-      ]
-    },
-    {
       "displayName": "Locations/OperationStatuses",
       "name": "Locations/OperationStatuses",
       "operations": [
@@ -96,104 +66,12 @@
       ]
     },
     {
-      "displayName": "landingZoneAccounts/landingZoneConfigurations/createCopy",
-      "name": "landingZoneAccounts/landingZoneConfigurations",
-      "operations": [
-        {
-          "description": "Provides a mechanism to create a copy of the landing zone configuration.",
-          "displayName": "LandingZoneConfigurationOperations_CreateCopy",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneAccounts/landingZoneConfigurations/createCopy/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Generate the landing zone.",
-          "displayName": "LandingZoneConfigurationOperations_GenerateLandingZone",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneAccounts/landingZoneConfigurations/generateLandingZone/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Provides a mechanism to update the authoring status.",
-          "displayName": "LandingZoneConfigurationOperations_UpdateAuthoringStatus",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneAccounts/landingZoneConfigurations/updateAuthoringStatus/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Create a duplicate of the landing zone configuration.",
-          "displayName": "LandingZoneConfigurationOperations_CreateCopy",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneAccounts/landingZoneConfigurations/createCopy/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Generate infrastructure as code (IaC) for a landing zone deployment.",
-          "displayName": "LandingZoneConfigurationOperations_GenerateLandingZone",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneAccounts/landingZoneConfigurations/generateLandingZone/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Update the authoring status on a landing zone configuration.",
-          "displayName": "LandingZoneConfigurationOperations_UpdateAuthoringStatus",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneAccounts/landingZoneConfigurations/updateAuthoringStatus/action",
-          "origin": null,
-          "properties": null
-        }
-      ]
-    },
-    {
-      "displayName": "landingZoneAccounts/landingZoneRegistrations/drift",
-      "name": "landingZoneAccounts/landingZoneRegistrations",
-      "operations": [
-        {
-          "description": "Compute drift for landing zone registration.",
-          "displayName": "LandingZoneRegistrationOperations_Drift",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/landingZoneAccounts/landingZoneRegistrations/drift/action",
-          "origin": null,
-          "properties": null
-        }
-      ]
-    },
-    {
       "displayName": "sovereignViews",
       "name": "sovereignViews",
       "operations": [
         {
-          "description": "Updates the Sovereign View resource.",
-          "displayName": "SovereignViewOperations_Update",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/sovereignViews/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Deletes the Sovereign View resource.",
-          "displayName": "SovereignViewOperations_Delete",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/sovereignViews/delete",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Creates or updates the Sovereign View resource.",
-          "displayName": "SovereignViewOperations_Create",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/sovereignViews/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Gets the Sovereign View resource.",
-          "displayName": "SovereignViewOperations_Get",
+          "description": "Lists the Sovereign View resources within a subscription.",
+          "displayName": "SovereignViewOperations_ListBySubscription",
           "isDataAction": false,
           "name": "Microsoft.Sovereign/sovereignViews/read",
           "origin": null,
@@ -208,10 +86,34 @@
           "properties": null
         },
         {
-          "description": "Lists the Sovereign View resources within a subscription.",
-          "displayName": "SovereignViewOperations_ListBySubscription",
+          "description": "Gets the Sovereign View resource.",
+          "displayName": "SovereignViewOperations_Get",
           "isDataAction": false,
           "name": "Microsoft.Sovereign/sovereignViews/read",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Creates or updates the Sovereign View resource.",
+          "displayName": "SovereignViewOperations_Create",
+          "isDataAction": false,
+          "name": "Microsoft.Sovereign/sovereignViews/write",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Deletes the Sovereign View resource.",
+          "displayName": "SovereignViewOperations_Delete",
+          "isDataAction": false,
+          "name": "Microsoft.Sovereign/sovereignViews/delete",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Updates the Sovereign View resource.",
+          "displayName": "SovereignViewOperations_Update",
+          "isDataAction": false,
+          "name": "Microsoft.Sovereign/sovereignViews/write",
           "origin": null,
           "properties": null
         },
@@ -220,6 +122,14 @@
           "displayName": "SovereignViewOperations_ComplianceDetails",
           "isDataAction": false,
           "name": "Microsoft.Sovereign/sovereignViews/complianceDetails/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Gets the compliance reasoning for given resource and dimension, including the reasoning for its linked and replica resources.",
+          "displayName": "SovereignViewOperations_ComplianceResourceDetails",
+          "isDataAction": false,
+          "name": "Microsoft.Sovereign/sovereignViews/complianceResourceDetails/action",
           "origin": null,
           "properties": null
         },
@@ -248,15 +158,7 @@
           "properties": null
         },
         {
-          "description": "Gets the compliance reasoning for given resource and dimension, including the reasoning for its linked and replica resources.",
-          "displayName": "SovereignViewOperations_ComplianceResourceDetails",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/sovereignViews/complianceResourceDetails/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Remediates the Sovereign View resource for the given ARM resource IDs.",
+          "description": "Remediates the Sovereign View resource for the given Azure Resource Manager resource IDs.",
           "displayName": "SovereignViewOperations_Remediate",
           "isDataAction": false,
           "name": "Microsoft.Sovereign/sovereignViews/remediate/action",
@@ -268,14 +170,6 @@
           "displayName": "SovereignViewOperations_RemediationResult",
           "isDataAction": false,
           "name": "Microsoft.Sovereign/sovereignViews/remediationResult/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Remediates the Sovereign View resource for the given Azure Resource Manager resource IDs.",
-          "displayName": "SovereignViewOperations_Remediate",
-          "isDataAction": false,
-          "name": "Microsoft.Sovereign/sovereignViews/remediate/action",
           "origin": null,
           "properties": null
         }
@@ -290,6 +184,20 @@
           "displayName": "action_checkNameAvailability",
           "isDataAction": false,
           "name": "Microsoft.Sovereign/Locations/checkNameAvailability/action",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "providerPermissions",
+      "name": "providerPermissions",
+      "operations": [
+        {
+          "description": "read providerPermissions",
+          "displayName": "read_providerPermissions",
+          "isDataAction": false,
+          "name": "Microsoft.Sovereign/providerPermissions/read",
           "origin": null,
           "properties": null
         }
