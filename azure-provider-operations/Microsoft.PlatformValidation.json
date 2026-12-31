@@ -222,6 +222,14 @@
       "name": "cloudValidations/validationExecutionPlans/executionPlanRuns/validationTestRuns",
       "operations": [
         {
+          "description": "List validation test runs for an execution plan run",
+          "displayName": "ValidationTestRuns_ListByExecutionPlanRun",
+          "isDataAction": false,
+          "name": "Microsoft.PlatformValidation/cloudValidations/validationExecutionPlans/executionPlanRuns/validationTestRuns/read",
+          "origin": null,
+          "properties": null
+        },
+        {
           "description": "Get a validation test run details",
           "displayName": "ValidationTestRuns_Get",
           "isDataAction": false,
@@ -230,10 +238,18 @@
           "properties": null
         },
         {
-          "description": "List validation test runs for an execution plan run",
-          "displayName": "ValidationTestRuns_ListByExecutionPlanRun",
+          "description": "Create or update a validation test run. This operation is reserved for internal service use. End users cannot manually create or update validation test runs; such requests return HTTP 400 with error code DisallowedEndUserOperation.",
+          "displayName": "ValidationTestRuns_CreateOrUpdate",
           "isDataAction": false,
-          "name": "Microsoft.PlatformValidation/cloudValidations/validationExecutionPlans/executionPlanRuns/validationTestRuns/read",
+          "name": "Microsoft.PlatformValidation/cloudValidations/validationExecutionPlans/executionPlanRuns/validationTestRuns/write",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Delete a validation test run. This operation is reserved for internal service use. End users cannot manually delete validation test runs; such requests return HTTP 400 with error code DisallowedEndUserOperation.",
+          "displayName": "ValidationTestRuns_Delete",
+          "isDataAction": false,
+          "name": "Microsoft.PlatformValidation/cloudValidations/validationExecutionPlans/executionPlanRuns/validationTestRuns/delete",
           "origin": null,
           "properties": null
         }
@@ -278,6 +294,20 @@
           "displayName": "ValidationTestVersions_List",
           "isDataAction": false,
           "name": "Microsoft.PlatformValidation/validationTests/versions/read",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "providerPermissions",
+      "name": "providerPermissions",
+      "operations": [
+        {
+          "description": "read providerPermissions",
+          "displayName": "read_providerPermissions",
+          "isDataAction": false,
+          "name": "Microsoft.PlatformValidation/providerPermissions/read",
           "origin": null,
           "properties": null
         }
