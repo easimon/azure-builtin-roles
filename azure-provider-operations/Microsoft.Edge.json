@@ -36,36 +36,6 @@
       ]
     },
     {
-      "displayName": "solutionBindings/deploy",
-      "name": "solutionBindings",
-      "operations": [
-        {
-          "description": "Post request to deploy",
-          "displayName": "SolutionBindings_Deploy",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionBindings/deploy/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Post request to publish",
-          "displayName": "SolutionBindings_Publish",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionBindings/publish/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Post request to resolve configuration",
-          "displayName": "SolutionBindings_ResolveConfiguration",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionBindings/resolveConfiguration/action",
-          "origin": null,
-          "properties": null
-        }
-      ]
-    },
-    {
       "displayName": "schemas",
       "name": "schemas",
       "operations": [
@@ -1148,38 +1118,6 @@
           "name": "Microsoft.Edge/contexts/write",
           "origin": null,
           "properties": null
-        },
-        {
-          "description": "Post request to execute",
-          "displayName": "Contexts_Execute",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/contexts/execute/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Post request to publish",
-          "displayName": "Contexts_Publish",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/contexts/publish/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Post request to resolve configuration",
-          "displayName": "Contexts_Resolve",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/contexts/resolve/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Post request to review configuration",
-          "displayName": "Contexts_Review",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/contexts/review/action",
-          "origin": null,
-          "properties": null
         }
       ]
     },
@@ -1274,30 +1212,6 @@
       "name": "solutionTemplates",
       "operations": [
         {
-          "description": "Create a Solution Template Version Resource",
-          "displayName": "SolutionTemplates_CreateVersion",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionTemplates/createVersion/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Deprecate resource",
-          "displayName": "SolutionTemplates_Deprecate",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionTemplates/deprecate/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Remove Solution Template Version Resource",
-          "displayName": "SolutionTemplates_RemoveVersion",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionTemplates/removeVersion/action",
-          "origin": null,
-          "properties": null
-        },
-        {
           "description": "List by subscription",
           "displayName": "SolutionTemplates_ListBySubscription",
           "isDataAction": false,
@@ -1344,6 +1258,22 @@
           "name": "Microsoft.Edge/solutionTemplates/write",
           "origin": null,
           "properties": null
+        },
+        {
+          "description": "Create a Solution Template Version Resource",
+          "displayName": "SolutionTemplates_CreateVersion",
+          "isDataAction": false,
+          "name": "Microsoft.Edge/solutionTemplates/createVersion/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Remove Solution Template Version Resource",
+          "displayName": "SolutionTemplates_RemoveVersion",
+          "isDataAction": false,
+          "name": "Microsoft.Edge/solutionTemplates/removeVersion/action",
+          "origin": null,
+          "properties": null
         }
       ]
     },
@@ -1352,42 +1282,50 @@
       "name": "targets",
       "operations": [
         {
-          "description": "Post request to deploy",
-          "displayName": "Targets_Deploy",
+          "description": "List by subscription",
+          "displayName": "Targets_ListBySubscription",
           "isDataAction": false,
-          "name": "Microsoft.Edge/targets/deploy/action",
+          "name": "Microsoft.Edge/targets/read",
           "origin": null,
           "properties": null
         },
         {
-          "description": "Deprecate resource",
-          "displayName": "Targets_Deprecate",
+          "description": "List by specified resource group",
+          "displayName": "Targets_ListByResourceGroup",
           "isDataAction": false,
-          "name": "Microsoft.Edge/targets/deprecate/action",
+          "name": "Microsoft.Edge/targets/read",
           "origin": null,
           "properties": null
         },
         {
-          "description": "Post request to publish",
-          "displayName": "Targets_Publish",
+          "description": "Get a Target Resource",
+          "displayName": "Targets_Get",
           "isDataAction": false,
-          "name": "Microsoft.Edge/targets/publish/action",
+          "name": "Microsoft.Edge/targets/read",
           "origin": null,
           "properties": null
         },
         {
-          "description": "Post request to resolve configuration",
-          "displayName": "Targets_Resolve",
+          "description": "Create or update a Target Resource",
+          "displayName": "Targets_CreateOrUpdate",
           "isDataAction": false,
-          "name": "Microsoft.Edge/targets/resolve/action",
+          "name": "Microsoft.Edge/targets/write",
           "origin": null,
           "properties": null
         },
         {
-          "description": "Post request to review configuration",
-          "displayName": "Targets_Review",
+          "description": "Delete a Target Resource",
+          "displayName": "Targets_Delete",
           "isDataAction": false,
-          "name": "Microsoft.Edge/targets/review/action",
+          "name": "Microsoft.Edge/targets/delete",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "update a Target Resource",
+          "displayName": "Targets_Update",
+          "isDataAction": false,
+          "name": "Microsoft.Edge/targets/write",
           "origin": null,
           "properties": null
         },
@@ -1440,66 +1378,18 @@
           "properties": null
         },
         {
-          "description": "Post request to update external validation status",
-          "displayName": "Targets_UpdateExternalValidationStatus",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/targets/updateExternalValidationStatus/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List by subscription",
-          "displayName": "Targets_ListBySubscription",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/targets/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "List by specified resource group",
-          "displayName": "Targets_ListByResourceGroup",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/targets/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a Target Resource",
-          "displayName": "Targets_Get",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/targets/read",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Create or update a Target Resource",
-          "displayName": "Targets_CreateOrUpdate",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/targets/write",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Delete a Target Resource",
-          "displayName": "Targets_Delete",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/targets/delete",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "update a Target Resource",
-          "displayName": "Targets_Update",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/targets/write",
-          "origin": null,
-          "properties": null
-        },
-        {
           "description": "Post request to unstage solution version",
           "displayName": "Targets_UnstageSolutionVersion",
           "isDataAction": false,
           "name": "Microsoft.Edge/targets/unstageSolutionVersion/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Post request to update external validation status",
+          "displayName": "Targets_UpdateExternalValidationStatus",
+          "isDataAction": false,
+          "name": "Microsoft.Edge/targets/updateExternalValidationStatus/action",
           "origin": null,
           "properties": null
         }
@@ -1756,48 +1646,16 @@
       "name": "solutionTemplates/versions",
       "operations": [
         {
-          "description": "Deprecate resource",
-          "displayName": "SolutionTemplateVersions_Deprecate",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionTemplates/versions/deprecate/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Post request for bulk deploy",
-          "displayName": "SolutionTemplateVersions_BulkDeploySolution",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionTemplates/versions/bulkDeploySolution/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Post request for bulk publish",
-          "displayName": "SolutionTemplateVersions_BulkPublishSolution",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionTemplates/versions/bulkPublishSolution/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Post request for bulk review",
-          "displayName": "SolutionTemplateVersions_BulkReviewSolution",
-          "isDataAction": false,
-          "name": "Microsoft.Edge/solutionTemplates/versions/bulkReviewSolution/action",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Get a Solution Template Version Resource",
-          "displayName": "SolutionTemplateVersions_Get",
+          "description": "List Solution Template Version Resources",
+          "displayName": "SolutionTemplateVersions_ListBySolutionTemplate",
           "isDataAction": false,
           "name": "Microsoft.Edge/solutionTemplates/versions/read",
           "origin": null,
           "properties": null
         },
         {
-          "description": "List Solution Template Version Resources",
-          "displayName": "SolutionTemplateVersions_ListBySolutionTemplate",
+          "description": "Get a Solution Template Version Resource",
+          "displayName": "SolutionTemplateVersions_Get",
           "isDataAction": false,
           "name": "Microsoft.Edge/solutionTemplates/versions/read",
           "origin": null,
@@ -1824,6 +1682,30 @@
           "displayName": "SolutionTemplateVersions_Update",
           "isDataAction": false,
           "name": "Microsoft.Edge/solutionTemplates/versions/write",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Post request for bulk deploy",
+          "displayName": "SolutionTemplateVersions_BulkDeploySolution",
+          "isDataAction": false,
+          "name": "Microsoft.Edge/solutionTemplates/versions/bulkDeploySolution/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Post request for bulk publish",
+          "displayName": "SolutionTemplateVersions_BulkPublishSolution",
+          "isDataAction": false,
+          "name": "Microsoft.Edge/solutionTemplates/versions/bulkPublishSolution/action",
+          "origin": null,
+          "properties": null
+        },
+        {
+          "description": "Post request for bulk review",
+          "displayName": "SolutionTemplateVersions_BulkReviewSolution",
+          "isDataAction": false,
+          "name": "Microsoft.Edge/solutionTemplates/versions/bulkReviewSolution/action",
           "origin": null,
           "properties": null
         }
@@ -3176,6 +3058,20 @@
           "displayName": "InternalCapacitySlices_ListByCapacitySlice",
           "isDataAction": false,
           "name": "Microsoft.Edge/capacitySlices/internalCapacitySlices/read",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "providerPermissions",
+      "name": "providerPermissions",
+      "operations": [
+        {
+          "description": "read providerPermissions",
+          "displayName": "read_providerPermissions",
+          "isDataAction": false,
+          "name": "Microsoft.Edge/providerPermissions/read",
           "origin": null,
           "properties": null
         }
