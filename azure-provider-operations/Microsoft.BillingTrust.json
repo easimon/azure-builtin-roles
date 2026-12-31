@@ -62,18 +62,10 @@
       "name": "assessments",
       "operations": [
         {
-          "description": "Delete an assessment. Long-running operation — returns 202 with a polling header, then 204 once the assessment and its rules have been removed and any rule side-effects undone. Authorized to the parent resource provider; the billing-account lifecycle also removes assessments automatically when the account is gone.",
-          "displayName": "Assessments_Delete",
+          "description": "List Assessment resources by parent",
+          "displayName": "Assessments_List",
           "isDataAction": false,
-          "name": "Microsoft.BillingTrust/assessments/delete",
-          "origin": null,
-          "properties": null
-        },
-        {
-          "description": "Create or update an Assessment. Long-running operation — returns 200 (replace) or 201 (create) with the `Azure-AsyncOperation` polling header on both responses.",
-          "displayName": "Assessments_CreateOrUpdate",
-          "isDataAction": false,
-          "name": "Microsoft.BillingTrust/assessments/write",
+          "name": "Microsoft.BillingTrust/assessments/read",
           "origin": null,
           "properties": null
         },
@@ -86,18 +78,18 @@
           "properties": null
         },
         {
-          "description": "List Assessment resources by parent",
-          "displayName": "Assessments_List",
+          "description": "Create or update an Assessment. Long-running operation — returns 200 (replace) or 201 (create) with the `Azure-AsyncOperation` polling header on both responses.",
+          "displayName": "Assessments_CreateOrUpdate",
           "isDataAction": false,
-          "name": "Microsoft.BillingTrust/assessments/read",
+          "name": "Microsoft.BillingTrust/assessments/write",
           "origin": null,
           "properties": null
         },
         {
-          "description": "Request a time-bound, principal-bound upload token for supplemental document uploads.",
-          "displayName": "Assessments_ListUploadToken",
+          "description": "Delete an assessment. Long-running operation — returns 202 with a polling header, then 204 once the assessment and its rules have been removed and any rule side-effects undone. Authorized to the parent resource provider; the billing-account lifecycle also removes assessments automatically when the account is gone.",
+          "displayName": "Assessments_Delete",
           "isDataAction": false,
-          "name": "Microsoft.BillingTrust/assessments/listUploadToken/action",
+          "name": "Microsoft.BillingTrust/assessments/delete",
           "origin": null,
           "properties": null
         },
@@ -168,6 +160,20 @@
           "displayName": "Rules_StartIndividualVerification",
           "isDataAction": false,
           "name": "Microsoft.BillingTrust/assessments/rules/startIndividualVerification/action",
+          "origin": null,
+          "properties": null
+        }
+      ]
+    },
+    {
+      "displayName": "providerPermissions",
+      "name": "providerPermissions",
+      "operations": [
+        {
+          "description": "read providerPermissions",
+          "displayName": "read_providerPermissions",
+          "isDataAction": false,
+          "name": "Microsoft.BillingTrust/providerPermissions/read",
           "origin": null,
           "properties": null
         }
